@@ -1,10 +1,4 @@
-<div align="center">
-
-# StarWalk Datacentre
-
 ### we looked at existing infrastructure tools and said "nah"
-
-</div>
 
 ---
 
