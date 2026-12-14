@@ -33,7 +33,7 @@ keeps renewing them. Nothing runs on your servers between renewals, no new port 
 private key stays on the machine that uses it.
 
 ```sh
-curl -fsSLO https://raw.githubusercontent.com/Starwalk-Datacentre/starwalk-ca/main/packaging/get.sh
+curl -fsSL https://getca.starwalk.tech -o get.sh
 less get.sh
 sudo bash get.sh
 ```
